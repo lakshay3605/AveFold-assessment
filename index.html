@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lakshay's futuristic developer portfolio" />
+  <title>Lakshay | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="grid-glow"></div>
+  <main class="shell" id="portfolio">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Developer Portfolio home"><span class="brand-mark">&lt;/&gt;</span><span>Developer <b>Portfolio</b></span></a>
+      <div class="controls">
+        <div class="swatches header-swatches" aria-label="Choose accent color">
+          <span class="control-label">Accent</span>
+          <button class="swatch active" data-accent="pink" style="--swatch:#ff3cac" aria-label="Pink accent"></button>
+          <button class="swatch" data-accent="purple" style="--swatch:#784bff" aria-label="Purple accent"></button>
+          <button class="swatch" data-accent="blue" style="--swatch:#399bff" aria-label="Blue accent"></button>
+          <button class="swatch" data-accent="green" style="--swatch:#35c98b" aria-label="Green accent"></button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to light theme"><span>☼</span><i></i><span>☾</span></button>
+        <div class="view-toggle" aria-label="Profile view">
+          <button id="compactBtn" aria-pressed="false"><span>▦</span> Compact</button>
+          <button id="expandedBtn" class="selected" aria-pressed="true"><span>♙</span> Expanded</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="profile-layout" id="top">
+      <aside class="identity-panel">
+        <div class="avatar-wrap"><img class="avatar" src="lakshay-profile.png" alt="Portrait of Lakshay" /></div>
+        <p class="eyebrow">HELLO, I AM</p>
+        <h1>Lakshay <em>✦</em></h1>
+        <p class="role">B.Tech Student <i></i> Web &amp; AI Developer <i></i> Startup Builder</p>
+        <div class="mini-skills" aria-label="Core skills"><span>⚛ React</span><span>⌘ Python</span><span>✦ Machine Learning</span></div>
+        <nav class="socials" aria-label="Social links">
+          <a href="https://github.com/lakshay3605" target="_blank" rel="noreferrer"><b>◉</b> GitHub <small>↗</small></a>
+          <a href="http://www.linkedin.com/in/lakshay-mahajan-093265234" target="_blank" rel="noreferrer"><b>in</b> LinkedIn <small>↗</small></a>
+          <div class="email-link"><b>✉</b><span><small>EMAIL</small>lakshaymahajan3605@gmail.com</span><button id="copyEmail" aria-label="Copy email address">⧉</button><span class="copied" role="status">Copied!</span></div>
+        </nav>
+        <a class="resume" href="Lakshay_Mahajan_Resume.pdf" download><span>⇩</span> Download Resume</a>
+      </aside>
+
+      <section class="details-panel">
+        <article class="about glass-card">
+          <div class="section-heading"><span class="heading-icon">♙</span><div><p class="eyebrow">A LITTLE BIT</p><h2>About Me</h2></div></div>
+          <p class="intro">“I'm Lakshay, a passionate B.Tech student with interests in Web Development, AI Development, and building startups. I enjoy exploring new technologies, turning ideas into reality, and leading and managing teams to build innovative solutions.”</p>
+          <div class="code-art" aria-hidden="true"><div class="screen"><span>&lt;/&gt;</span><i></i><i></i><i></i></div><div class="keyboard"></div></div>
+        </article>
+
+        <section class="skills-section">
+          <div class="section-heading"><span class="heading-icon">&lt;/&gt;</span><div><p class="eyebrow">WHAT I BUILD WITH</p><h2>Technical Skills</h2></div></div>
+          <div class="skill-cards"><div class="skill-card react"><b>⚛</b><span>React<small>Frontend</small></span></div><div class="skill-card python"><b>⌘</b><span>Python<small>Programming</small></span></div><div class="skill-card ml"><b>✦</b><span>Machine Learning<small>Artificial Intelligence</small></span></div></div>
+        </section>
+
+        <section class="stats glass-card">
+          <div class="stats-title"><span>ϟ</span><h2>Quick Stats</h2></div>
+          <div class="stat-grid"><div><b>🏆</b><strong>5+</strong><small>Projects</small></div><div><b>✦</b><strong>1+</strong><small>Years of Learning</small></div><div><b>♧</b><strong>500+</strong><small>Community Reach</small></div><div class="motto"><strong>Dream.<br />Code. <em>Build.</em></strong></div></div>
+        </section>
+
+        <section class="toolbar glass-card" aria-label="Introduction audio player">
+          <div class="listen"><span class="wave">⌁</span><span><small>GET TO KNOW ME</small><b>Listen to My Introduction</b></span></div>
+          <button id="speechBtn" class="audio-play" aria-label="Play introduction">▶</button>
+          <div class="audio-progress"><output id="elapsedTime">00:00</output><input id="speechProgress" type="range" min="0" max="27" value="0" disabled aria-label="Approximate speech progress" /><output id="durationTime">00:27</output><small>EST.</small></div>
+        </section>
+      </section>
+    </div>
+  </main>
+  <audio id="introAudio" preload="metadata" src="lakshay-introduction.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

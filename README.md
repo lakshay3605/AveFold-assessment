@@ -1,0 +1,3 @@
+# Lakshay Developer Portfolio
+
+Open `index.html` in any modern browser, or run a local server from this folder (for example, `python -m http.server 8000`) and visit `http://localhost:8000`. The site is a responsive glassmorphism developer portfolio with dark and light themes, accent selection, compact and expanded views, social and email actions, a downloadable resume, and an introduction audio player. I tested the JavaScript syntax and verified the wired profile image, resume, and MP3 project assets; used the browser controls to check theme, view, accent, email-copy, and audio playback interactions.
